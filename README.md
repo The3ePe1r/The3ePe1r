@@ -40,6 +40,13 @@
 - 💬 Telegram: [@The3ePe1r](https://t.me/The3ePe1r)
 - 🌐 Website: (coming soon!)
 
+### ☕ Support My Work
+<p align="center">
+  <a href="https://www.coffeebede.com/the_3epe1r">
+    <p>Treat me to a coffee.</p>
+  </a>
+</p>
+
 ---
 
 ### 📊 GitHub Stats

@@ -41,10 +41,8 @@
 - 🌐 Website: (coming soon!)
 
 ### ☕ Support My Work
-<p align="center">
-  <a href="https://www.coffeebede.com/the_3epe1r">
-    <p>Treat me to a coffee.</p>
-  </a>
+<p>
+  - <a href="https://www.coffeebede.com/the_3epe1r">Treat me to a coffee.</a>
 </p>
 
 ---

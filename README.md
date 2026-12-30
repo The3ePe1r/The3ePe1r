@@ -7,10 +7,13 @@
 </p>
 
 <p>
-  <a href="https://github.com/The3ePe1r"><img src="https://img.shields.io/badge/GitHub-@The3ePe1r-17111F?style=flat-square&logo=github&logoColor=C4A5FF" alt="GitHub profile"></a>
-  <a href="mailto:sepehrrgb12@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-17111F?style=flat-square&logo=gmail&logoColor=C4A5FF" alt="Email"></a>
-  <a href="https://x.com/The3ePe1r"><img src="https://img.shields.io/badge/X-Follow-17111F?style=flat-square&logo=x&logoColor=C4A5FF" alt="X"></a>
-  <a href="https://t.me/The3ePe1r"><img src="https://img.shields.io/badge/Telegram-Message-17111F?style=flat-square&logo=telegram&logoColor=C4A5FF" alt="Telegram"></a>
+  <a href="https://github.com/The3ePe1r">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:sepehrrgb12@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://x.com/The3ePe1r">X</a>
+  &nbsp;·&nbsp;
+  <a href="https://t.me/The3ePe1r">Telegram</a>
 </p>
 
 </div>

@@ -1,6 +1,12 @@
-<h1 align="center">Sepehr Mohammadi</h1>
-<p align="center"><b>Full-stack developer &nbsp;·&nbsp; Open-source builder</b></p>
-<p align="center">Developer tools, web applications, 3D experiences and Linux customization.</p>
+<p align="center">
+  <img src="./assets/profile-banner.svg" width="100%" alt="Sepehr Mohammadi — Full-stack developer and open-source builder">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Developer%20Tools-31234b?style=flat-square&logo=github&logoColor=c4b5fd" alt="Developer tools">
+  <img src="https://img.shields.io/badge/Platform-Linux-31234b?style=flat-square&logo=linux&logoColor=fcc624" alt="Linux">
+  <img src="https://img.shields.io/badge/Build-Open%20Source-31234b?style=flat-square&logo=opensourceinitiative&logoColor=bcf77f" alt="Open source">
+</p>
 
 <p align="center">
   <a href="mailto:sepehrrgb12@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-24232c?style=flat-square&logo=gmail&logoColor=c4b5fd"></a>
@@ -10,7 +16,7 @@
 
 ---
 
-## Featured project
+## ✦ &nbsp; Featured project
 
 ### [Repro ↗](https://github.com/The3ePe1r/Repro)
 
@@ -29,24 +35,26 @@ An open-source desktop browser lab for finding, reproducing and understanding fr
 
 [Website](https://repro-delta.vercel.app/) · [Source code](https://github.com/The3ePe1r/Repro) · [Download](https://github.com/The3ePe1r/Repro/releases)
 
-## Selected work
+## ◇ &nbsp; Selected work
 
-### [Yaldane Alley](https://github.com/The3ePe1r/Yaldane-alley)
+### 🌙 &nbsp; [Yaldane Alley](https://github.com/The3ePe1r/Yaldane-alley)
 A multiplayer 3D social world inspired by the Iranian Yalda tradition, with snowy streets, customizable homes, gifts and social spaces.
 
 `Three.js` · `JavaScript` · `Supabase` &nbsp; | &nbsp; [Play online](https://yaldane.ir/)
 
-### [Crimson SDDM](https://github.com/The3ePe1r/Crimson-SDDM)
+### 🌌 &nbsp; [Crimson SDDM](https://github.com/The3ePe1r/Crimson-SDDM)
 A celestial-inspired Linux login theme with an animated background, golden accents and a minimal dark interface.
+
+<a href="https://github.com/The3ePe1r/Crimson-SDDM"><img src="https://raw.githubusercontent.com/The3ePe1r/Crimson-SDDM/main/screenshots/preview-1.png" alt="Crimson SDDM celestial login theme preview" width="100%"></a>
 
 `QML` · `Qt` · `Linux`
 
-### [StarBucks](https://github.com/The3ePe1r/StarBucks)
+### ☕ &nbsp; [StarBucks](https://github.com/The3ePe1r/StarBucks)
 A Persian, right-to-left coffee shop web application with a product catalog, customer accounts, order management, support tickets and admin tools.
 
 `Python` · `Flask` · `PostgreSQL`
 
-## Technologies
+## ⌘ &nbsp; Technologies
 
 **Frontend**  
 ![TypeScript](https://img.shields.io/badge/TypeScript-24232c?style=flat-square&logo=typescript&logoColor=3178c6)
@@ -71,14 +79,25 @@ A Persian, right-to-left coffee shop web application with a product catalog, cus
 ![Git](https://img.shields.io/badge/Git-24232c?style=flat-square&logo=git&logoColor=f05032)
 ![Vercel](https://img.shields.io/badge/Vercel-24232c?style=flat-square&logo=vercel&logoColor=white)
 
-## Beyond the editor
+## ♫ &nbsp; Beyond the editor
 
 I play the violin and enjoy visual design. I like working where software, design and creativity meet.
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Music-Violin-31234b?style=flat-square&logoColor=white" alt="Violin">
+  <img src="https://img.shields.io/badge/Design-Visual%20arts-31234b?style=flat-square&logoColor=white" alt="Visual design">
+</p>
+
+## ↗ &nbsp; GitHub activity
+
+[![Public repositories](https://img.shields.io/badge/Public%20repositories-Explore-9c7ce7?style=flat-square&logo=github&logoColor=white)](https://github.com/The3ePe1r?tab=repositories)
+[![Repro issues](https://img.shields.io/github/issues/The3ePe1r/Repro?style=flat-square&label=Repro%20issues&color=9c7ce7)](https://github.com/The3ePe1r/Repro/issues)
+[![Repro forks](https://img.shields.io/github/forks/The3ePe1r/Repro?style=flat-square&color=9c7ce7)](https://github.com/The3ePe1r/Repro/forks)
 
 ---
 
 <p align="center">
   <a href="https://github.com/The3ePe1r?tab=repositories">All repositories</a>
   &nbsp;·&nbsp;
-  <a href="https://www.coffeebede.com/the_3epe1r">Buy me a coffee</a>
+  <a href="https://www.coffeebede.com/the_3epe1r">☕ Buy me a coffee</a>
 </p>

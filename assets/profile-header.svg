@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Sepehr Mohammadi — Full-stack Developer</title>
+  <desc id="desc">A dark violet developer banner with animated orbital lines, glowing nodes and a terminal-inspired identity mark.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08060f"/>
+      <stop offset=".55" stop-color="#120b20"/>
+      <stop offset="1" stop-color="#090711"/>
+    </linearGradient>
+    <radialGradient id="glowA">
+      <stop offset="0" stop-color="#9b6cff" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#9b6cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB">
+      <stop offset="0" stop-color="#d9c4ff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#d9c4ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset=".52" stop-color="#c4a5ff"/>
+      <stop offset="1" stop-color="#f0e7ff"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#b99aff" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <circle cx="960" cy="150" r="270" fill="url(#glowA)"/>
+  <circle cx="1080" cy="320" r="210" fill="url(#glowB)"/>
+  <path d="M0 292C210 248 270 345 470 298S790 240 940 284s180 32 260-3" fill="none" stroke="#8b5cf6" stroke-opacity=".16" stroke-width="1.5"/>
+  <path d="M0 310C190 272 302 360 486 316s300-58 460-17 175 33 254 0" fill="none" stroke="#c4a5ff" stroke-opacity=".11" stroke-width="1"/>
+
+  <g transform="translate(76 70)">
+    <rect x="0" y="0" width="164" height="30" rx="15" fill="#211632" stroke="#6e4ba8" stroke-opacity=".7"/>
+    <circle cx="17" cy="15" r="4" fill="#c4a5ff"/>
+    <text x="31" y="19.5" fill="#d9c8f5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.4">~/SEPEHR</text>
+    <text x="0" y="104" fill="#f4efff" font-family="Inter, ui-sans-serif, Arial, sans-serif" font-size="52" font-weight="750" letter-spacing="1.1">SEPEHR MOHAMMADI</text>
+    <rect x="1" y="126" width="58" height="3" rx="1.5" fill="url(#accent)"/>
+    <text x="0" y="166" fill="#cbb6f5" font-family="Inter, ui-sans-serif, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="4">FULL-STACK DEVELOPER</text>
+    <text x="0" y="205" fill="#9f91b5" font-family="Inter, ui-sans-serif, Arial, sans-serif" font-size="13" letter-spacing="2.1">DESIGN  /  BUILD  /  DEBUG  /  SHIP</text>
+    <rect x="0" y="226" width="9" height="18" rx="2" fill="#b99aff" opacity=".9">
+      <animate attributeName="opacity" values=".9;.2;.9" dur="1.25s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <g transform="translate(958 177)">
+    <g fill="none" stroke="#b99aff" stroke-opacity=".22">
+      <ellipse rx="174" ry="64" transform="rotate(-28)"/>
+      <ellipse rx="174" ry="64" transform="rotate(32)"/>
+      <ellipse rx="126" ry="126"/>
+    </g>
+    <g fill="none" stroke="url(#accent)" stroke-width="1.5" stroke-linecap="round" opacity=".78">
+      <path d="M-160 0C-90-112 80-126 166-18"/>
+      <path d="M-142 76C-46 132 88 111 151 34" stroke-dasharray="3 8"/>
+    </g>
+    <g class="orbit" fill="none" stroke="#d9c4ff" stroke-width="1.5">
+      <ellipse rx="174" ry="64" transform="rotate(-28)"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite"/>
+    </g>
+    <circle cx="0" cy="0" r="54" fill="#1b102b" stroke="#9b76d6" stroke-opacity=".8" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="43" fill="none" stroke="#c4a5ff" stroke-opacity=".28" stroke-dasharray="2 7"/>
+    <text x="0" y="12" text-anchor="middle" fill="#e9ddff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="38" font-weight="700">&lt;/&gt;</text>
+    <circle cx="-144" cy="-69" r="5" fill="#c4a5ff" filter="url(#softGlow)">
+      <animate attributeName="r" values="4;7;4" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="151" cy="41" r="4" fill="#a78bfa" filter="url(#softGlow)"/>
+    <circle cx="57" cy="-115" r="3" fill="#eee5ff"/>
+    <circle cx="-70" cy="119" r="3.5" fill="#8b5cf6"/>
+  </g>
+
+  <text x="1124" y="326" text-anchor="end" fill="#8f7da9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2">THE3EPE1R  ·  2026</text>
+</svg>

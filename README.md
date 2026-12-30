@@ -1,58 +1,84 @@
-<h1 align="center">Hi there, I'm SEPEHR! 👋</h1>
+<h1 align="center">Sepehr Mohammadi</h1>
+<p align="center"><b>Full-stack developer &nbsp;·&nbsp; Open-source builder</b></p>
+<p align="center">Developer tools, web applications, 3D experiences and Linux customization.</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=435&lines=Full-Stack+Developer;Flask+%2B+SQL+Enthusiast;Always+Building" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <a href="https://yourwebsite.ir"><img src="https://img.shields.io/badge/🌐_Website-000?style=for-the-badge" alt="Website"></a>
-  <a href="mailto:sepehrrgb12@gmail.com"><img src="https://img.shields.io/badge/📧_Email-333?style=for-the-badge" alt="Email"></a>
-  <a href="https://x.com/The3ePe1r"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-</p>
-
----
-
-### 🧑‍💻 About Me
-- 🌐 Full-stack developer, building complete web applications from front to back
-- 🔭 Currently working on my personal website
-- 🌱 Strengthening my backend skills with Flask & SQL
-- ⚡ Fun fact: I really can't remember right now. 🥰
-
----
-
-### 🛠️ Skills & Tools
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
----
-
-### 📫 How to Reach Me
-- 📧 Email: `sepehrrgb12@gmail.com` (Yeah... I know it's a bit weird. 🤷)
-- 𝕏 X (Twitter): [@The3ePe1r](https://x.com/The3ePe1r)
-- 💬 Telegram: [@The3ePe1r](https://t.me/The3ePe1r)
-- 🌐 Website: Coming soon...
-
----
-
-### ☕ Support My Work
-<p>
-  <a href="https://www.coffeebede.com/the_3epe1r">☕ Treat me to a coffee</a>
+  <a href="mailto:sepehrrgb12@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-24232c?style=flat-square&logo=gmail&logoColor=c4b5fd"></a>
+  <a href="https://x.com/The3ePe1r"><img alt="X" src="https://img.shields.io/badge/X-24232c?style=flat-square&logo=x&logoColor=white"></a>
+  <a href="https://t.me/The3ePe1r"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-24232c?style=flat-square&logo=telegram&logoColor=c4b5fd"></a>
 </p>
 
 ---
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=The3ePe1r&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=The3ePe1r&theme=tokyonight" alt="GitHub Streak" />
-</p>
+## Featured project
+
+### [Repro ↗](https://github.com/The3ePe1r/Repro)
+
+**One URL. Every breakpoint.**
+
+An open-source desktop browser lab for finding, reproducing and understanding frontend bugs. Compare Chromium, Firefox and WebKit, inspect layout differences, record interactions and export reproducible regression tests.
+
+<a href="https://github.com/The3ePe1r/Repro">
+  <img src="https://raw.githubusercontent.com/The3ePe1r/Repro/main/docs/workspace.jpg" alt="Repro desktop workspace showing real cross-browser testing" width="100%">
+</a>
+
+`TypeScript` · `React` · `Electron` · `Playwright`
+
+[![Release](https://img.shields.io/github/v/release/The3ePe1r/Repro?include_prereleases&style=flat-square&color=bcf77f&label=Release)](https://github.com/The3ePe1r/Repro/releases)
+[![Stars](https://img.shields.io/github/stars/The3ePe1r/Repro?style=flat-square&color=bcf77f)](https://github.com/The3ePe1r/Repro/stargazers)
+
+[Website](https://repro-delta.vercel.app/) · [Source code](https://github.com/The3ePe1r/Repro) · [Download](https://github.com/The3ePe1r/Repro/releases)
+
+## Selected work
+
+### [Yaldane Alley](https://github.com/The3ePe1r/Yaldane-alley)
+A multiplayer 3D social world inspired by the Iranian Yalda tradition, with snowy streets, customizable homes, gifts and social spaces.
+
+`Three.js` · `JavaScript` · `Supabase` &nbsp; | &nbsp; [Play online](https://yaldane.ir/)
+
+### [Crimson SDDM](https://github.com/The3ePe1r/Crimson-SDDM)
+A celestial-inspired Linux login theme with an animated background, golden accents and a minimal dark interface.
+
+`QML` · `Qt` · `Linux`
+
+### [StarBucks](https://github.com/The3ePe1r/StarBucks)
+A Persian, right-to-left coffee shop web application with a product catalog, customer accounts, order management, support tickets and admin tools.
+
+`Python` · `Flask` · `PostgreSQL`
+
+## Technologies
+
+**Frontend**  
+![TypeScript](https://img.shields.io/badge/TypeScript-24232c?style=flat-square&logo=typescript&logoColor=3178c6)
+![JavaScript](https://img.shields.io/badge/JavaScript-24232c?style=flat-square&logo=javascript&logoColor=f7df1e)
+![React](https://img.shields.io/badge/React-24232c?style=flat-square&logo=react&logoColor=61dafb)
+![HTML](https://img.shields.io/badge/HTML-24232c?style=flat-square&logo=html5&logoColor=e34f26)
+![CSS](https://img.shields.io/badge/CSS-24232c?style=flat-square&logo=css&logoColor=c4b5fd)
+![Vite](https://img.shields.io/badge/Vite-24232c?style=flat-square&logo=vite&logoColor=646cff)
+
+**Backend & data**  
+![Python](https://img.shields.io/badge/Python-24232c?style=flat-square&logo=python&logoColor=ffd343)
+![Flask](https://img.shields.io/badge/Flask-24232c?style=flat-square&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-24232c?style=flat-square&logo=nodedotjs&logoColor=5fa04e)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24232c?style=flat-square&logo=postgresql&logoColor=9ab8e0)
+![Supabase](https://img.shields.io/badge/Supabase-24232c?style=flat-square&logo=supabase&logoColor=3fcf8e)
+
+**Desktop, 3D & tooling**  
+![Electron](https://img.shields.io/badge/Electron-24232c?style=flat-square&logo=electron&logoColor=9feaf9)
+![Three.js](https://img.shields.io/badge/Three.js-24232c?style=flat-square&logo=threedotjs&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-24232c?style=flat-square&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-24232c?style=flat-square&logo=linux&logoColor=fcc624)
+![Git](https://img.shields.io/badge/Git-24232c?style=flat-square&logo=git&logoColor=f05032)
+![Vercel](https://img.shields.io/badge/Vercel-24232c?style=flat-square&logo=vercel&logoColor=white)
+
+## Beyond the editor
+
+I play the violin and enjoy visual design. I like working where software, design and creativity meet.
 
 ---
 
 <p align="center">
-  <i>"Coding isn't just about writing code — it's about building things that make life easier and more beautiful."</i>
+  <a href="https://github.com/The3ePe1r?tab=repositories">All repositories</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.coffeebede.com/the_3epe1r">Buy me a coffee</a>
 </p>

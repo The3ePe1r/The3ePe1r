@@ -41,9 +41,10 @@ I care about the details users notice and the engineering decisions they don't: 
 ### 03 / Stack
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,threejs,python,postgres,supabase,vite,electron,git,github,linux" alt="JavaScript, TypeScript, React, Node.js, Three.js, Python, PostgreSQL, Supabase, Vite, Electron, Git, GitHub and Linux" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,ts,react,nodejs,threejs,py,postgres,supabase,vite,electron,git,github,arch&perline=7&theme=light">
+    <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,threejs,py,postgres,supabase,vite,electron,git,github,arch&perline=7&theme=dark" alt="JavaScript, TypeScript, React, Node.js, Three.js, Python, PostgreSQL, Supabase, Vite, Electron, Git, GitHub and Arch Linux">
+  </picture>
 </p>
 
 | Area | Technologies |
